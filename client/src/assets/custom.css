@@ -1,0 +1,618 @@
+/* Core University Theme & Variables */
+
+/* Specialized Dashboard Cards */
+.attendance-card {
+  border-radius: 15px;
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.attendance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Typography & Stats --- */
+.stat-item h2 {
+  font-weight: 800;
+  background: linear-gradient(to right, var(--uni-dark), var(--uni-blue));
+  /* Fixed Gradient Logic to remove yellow line warnings */
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Big percentage display for students */
+.percentage-circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  border: 6px solid var(--uni-blue);
+  margin: 0 auto;
+  color: var(--uni-dark);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* --- Buttons --- */
+.btn-interactive {
+  transition: all 0.3s ease;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 8px;
+}
+
+.btn-interactive:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+  transform: scale(1.02);
+}
+
+/* --- Status & Indicators --- */
+.status-present {
+  color: var(--uni-success);
+  font-weight: bold;
+}
+
+.status-absent {
+  color: var(--uni-danger);
+  font-weight: bold;
+}
+
+.bg-light-success { background-color: #e8f5e9 !important; }
+.bg-light-danger { background-color: #ffebee !important; }
+
+/* General Hover Shadow Utility */
+.hover-shadow:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.175) !important;
+}
+
+/* Login Page*/
+/* Full Screen Wrapper */
+.login-page-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 1. Animated Background (Ken Burns Effect) */
+.login-animated-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+  animation: kenBurnsZoom 20s infinite alternate ease-in-out;
+}
+
+@keyframes kenBurnsZoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.15); }
+}
+
+/* 2. Overlay for Depth */
+.login-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(26, 34, 56, 0.6) 0%, rgba(26, 34, 56, 0.4) 100%);
+  z-index: -1;
+}
+
+/* 3. Glassmorphism Card Effect */
+.login-glass-card {
+  max-width: 450px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85); /* Semi-transparent */
+  backdrop-filter: blur(15px); /* Frost effect */
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 25px;
+  transition: transform 0.3s ease;
+}
+
+.login-glass-card:hover {
+  transform: translateY(-5px); /* Subtle lift on hover */
+}
+
+/* Icon Styling */
+.login-icon-circle {
+  width: 80px;
+  height: 80px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Floating Input Styling */
+.custom-input {
+  border-radius: 12px !important;
+  border: 1px solid transparent !important;
+  background-color: rgba(248, 249, 250, 0.8) !important;
+  transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+  background-color: #fff !important;
+  border-color: #dee2e6 !important;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05) !important;
+  transform: translateY(-1px);
+}
+
+/* Submit Button Animation */
+.login-submit-btn {
+  border-radius: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.login-submit-btn:hover {
+  filter: brightness(1.1);
+  transform: scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Input Styles */
+.form-control-lg {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.form-control-lg:focus {
+    background: #fff !important;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.1) !important;
+    transform: translateY(-1px);
+}
+
+/*teacher-faculty portel*/
+/* Custom Styles for University Aesthetic */
+
+
+
+.portal-container {
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.shadow-soft {
+  box-shadow: var(--soft-shadow);
+}
+
+/* Stat Cards */
+.stat-card {
+  color: white;
+  transition: transform 0.2s ease;
+}
+.stat-card:hover { transform: translateY(-3px); }
+
+.card-present { background: linear-gradient(135deg, #04744f 0%, #04744f 100%); }
+.card-absent { background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); }
+.card-unmarked { background: linear-gradient(135deg, #64748b 0%, #475569 100%); }
+
+/* Professional Table */
+.custom-table thead th {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  padding: 15px;
+  border: none;
+}
+
+.custom-table tbody tr { border-bottom: 1px solid #f1f5f9; }
+
+/* Status Toggle Buttons */
+.status-toggle {
+  display: inline-flex;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.btn-p, .btn-a {
+  border: none;
+  padding: 6px 15px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: 0.2s;
+  background: transparent;
+  color: #64748b;
+}
+
+.btn-p.active { background: #dcfce7; color: #023d19; }
+.btn-a.active { background: #fee2e2; color: #b91c1c; }
+
+/* Target the Submit Button specifically */
+.submit-btn {
+  background-color: #a00037 !important; /* Deep Crimson/Maroon */
+  color: #ffffff !important;           /* Force white text */
+  border: none !important;
+  transition: all 0.3s ease-in-out !important;
+  box-shadow: 0 4px 15px rgba(160, 0, 55, 0.3) !important;
+}
+
+/* Fix the Hover State */
+.submit-btn:hover {
+  background-color: #7d002b !important; /* Darker shade on hover */
+  color: #ffffff !important;           /* Keep text white on hover */
+  transform: translateY(-2px) !important; /* Lift effect */
+  box-shadow: 0 6px 20px rgba(160, 0, 55, 0.4) !important;
+}
+
+/* Fix the Active (Click) State */
+.submit-btn:active {
+  transform: translateY(0px) !important;
+  box-shadow: 0 2px 10px rgba(160, 0, 55, 0.2) !important;
+}
+
+/* Background for the Roll Number Display Area */
+.bg-light-success {
+  background-color: #f0fdf4 !important; /* Extremely light green */
+  border-left: 4px solid #10b981 !important; /* Green accent border */
+  border-radius: 12px !important;
+  resize: none;
+  padding: 10px;
+}
+
+/* Ensure the scrollbar inside the table is clean */
+.table-responsive::-webkit-scrollbar {
+  width: 6px;
+}
+.table-responsive::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+}
+
+/*Student Dashboard*/
+.bg-light-success {
+  background-color: #dcfce7 !important;
+}
+
+.bg-light-danger {
+  background-color: #fee2e2 !important;
+}
+
+.text-success {
+  color: #15803d !important;
+}
+
+.text-danger {
+  color: #b91c1c !important;
+}
+
+.rounded-4 {
+  border-radius: 1rem !important;
+}
+
+
+:root {
+  --uni-blue: #a50034;
+  --uni-dark: #2d2926;
+  --uni-success: #d4af37;
+  --glass-bg: rgba(255, 255, 255, 0.9);
+}
+
+/* Global Body Styling */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- Layout & Utilities --- */
+.transition {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Update this in your custom.css */
+.navbar {
+  backdrop-filter: blur(8px);
+  background-color: rgba(26, 34, 56, 0.98) !important; /* Slate Navy */
+  border-bottom: 2px solid #D4AF37; /* Optional Gold line at the bottom */
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffffff !important;
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+/* --- Glassmorphism & Cards --- */
+.uni-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.uni-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Specialized Dashboard Cards */
+.attendance-card {
+  border-radius: 15px;
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.attendance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Typography & Stats --- */
+.stat-item h2 {
+  font-weight: 800;
+  background: linear-gradient(to right, var(--uni-dark), var(--uni-blue));
+  /* Fixed Gradient Logic to remove yellow line warnings */
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Big percentage display for students */
+.percentage-circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  border: 6px solid var(--uni-blue);
+  margin: 0 auto;
+  color: var(--uni-dark);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* --- Buttons --- */
+.btn-interactive {
+  transition: all 0.3s ease;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 8px;
+}
+
+.btn-interactive:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+  transform: scale(1.02);
+}
+
+/* --- Status & Indicators --- */
+.status-present {
+  color: var(--uni-success);
+  font-weight: bold;
+}
+
+.status-absent {
+  color: var(--uni-danger);
+  font-weight: bold;
+}
+
+.bg-light-success { background-color: #e8f5e9 !important; }
+.bg-light-danger { background-color: #ffebee !important; }
+
+/* General Hover Shadow Utility */
+.hover-shadow:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.175) !important;
+}
+
+/* Login Page*/
+.letter-spacing-1 {
+    letter-spacing: 1px;
+}
+
+/* 1. Root container takes full screen height */
+.login-screen {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden; /* Prevents scrollbars */
+}
+
+/* 2. Background remains fixed and blurred */
+.login-bg-blur {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('bg-login2.jpg') center/cover no-repeat;
+    filter: blur(10px);
+    transform: scale(1.1); /* Prevents white edges from blur */
+    z-index: 1;
+}
+
+/* 3. Flex container forces the card to the center */
+.login-flex-container {
+    position: relative;
+    z-index: 2; /* Sits above the background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+}
+
+/* 4. The Login Card styling */
+.login-card-fixed {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    border: none;
+    background: rgba(255, 255, 255, 0.95); /* Semi-transparent white */
+    backdrop-filter: blur(5px); /* Extra glass effect */
+}
+
+/* Input Styles */
+.form-control-lg {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.form-control-lg:focus {
+    background: #fff !important;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.1) !important;
+    transform: translateY(-1px);
+}
+
+/*teacher-faculty portel*/
+/* Custom Styles for University Aesthetic */
+
+
+
+.portal-container {
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.shadow-soft {
+  box-shadow: var(--soft-shadow);
+}
+
+/* Stat Cards */
+.stat-card {
+  color: white;
+  transition: transform 0.2s ease;
+}
+.stat-card:hover { transform: translateY(-3px); }
+
+.card-present { background: linear-gradient(135deg, #04744f 0%, #04744f 100%); }
+.card-absent { background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); }
+.card-unmarked { background: linear-gradient(135deg, #64748b 0%, #475569 100%); }
+
+/* Professional Table */
+.custom-table thead th {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  padding: 15px;
+  border: none;
+}
+
+.custom-table tbody tr { border-bottom: 1px solid #f1f5f9; }
+
+/* Status Toggle Buttons */
+.status-toggle {
+  display: inline-flex;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.btn-p, .btn-a {
+  border: none;
+  padding: 6px 15px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: 0.2s;
+  background: transparent;
+  color: #64748b;
+}
+
+.btn-p.active { background: #dcfce7; color: #023d19; }
+.btn-a.active { background: #fee2e2; color: #b91c1c; }
+
+/* Target the Submit Button specifically */
+.submit-btn {
+  background-color: #a00037 !important; /* Deep Crimson/Maroon */
+  color: #ffffff !important;           /* Force white text */
+  border: none !important;
+  transition: all 0.3s ease-in-out !important;
+  box-shadow: 0 4px 15px rgba(160, 0, 55, 0.3) !important;
+}
+
+/* Fix the Hover State */
+.submit-btn:hover {
+  background-color: #7d002b !important; /* Darker shade on hover */
+  color: #ffffff !important;           /* Keep text white on hover */
+  transform: translateY(-2px) !important; /* Lift effect */
+  box-shadow: 0 6px 20px rgba(160, 0, 55, 0.4) !important;
+}
+
+/* Fix the Active (Click) State */
+.submit-btn:active {
+  transform: translateY(0px) !important;
+  box-shadow: 0 2px 10px rgba(160, 0, 55, 0.2) !important;
+}
+
+/* Background for the Roll Number Display Area */
+.bg-light-success {
+  background-color: #f0fdf4 !important; /* Extremely light green */
+  border-left: 4px solid #10b981 !important; /* Green accent border */
+  border-radius: 12px !important;
+  resize: none;
+  padding: 10px;
+}
+
+/* Ensure the scrollbar inside the table is clean */
+.table-responsive::-webkit-scrollbar {
+  width: 6px;
+}
+.table-responsive::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+}
+
+/*Student Dashboard*/
+.bg-light-success {
+  background-color: #dcfce7 !important;
+}
+
+.bg-light-danger {
+  background-color: #fee2e2 !important;
+}
+
+.text-success {
+  color: #15803d !important;
+}
+
+.text-danger {
+  color: #b91c1c !important;
+}
+
+.rounded-4 {
+  border-radius: 1rem !important;
+}
+
